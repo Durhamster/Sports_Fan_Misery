@@ -8,7 +8,7 @@ name="nrl_options"
 class="drop_down"
 id="nrl_team_options"
 autocomplete="off">
-  <option class="team_selection" id="default" value="default" selected="selected">Choose your NHL Team</option>
+  <option class="team_selection" id="default" value="default" selected="selected">Choose your NRL Team</option>
   <option class="team_selection" id="BRI" value="BRI">Brisbane Broncos</option>
   <option class="team_selection" id="CAN" value="CAN">Canberra Raiders</option>
   <option class="team_selection" id="BUL" value="BUL">Canterbury-Bankstown Bulldogs</option>
